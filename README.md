@@ -3,6 +3,7 @@
 [![GitHub Pages](https://github.com/vlloikov/web-development/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vlloikov/web-development/actions/workflows/pages.yml)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/ru/docs/Web/JavaScript)
 
 Лабораторные работы по дисциплинам **«Введение во frontend-разработку»** и **«Информационные технологии и программирование»** в СКФУ.
 
@@ -24,9 +25,17 @@
 
 ### Информационные технологии и программирование
 
+#### Лабораторные работы
+
 | Работа | Содержание | Код |
 | --- | --- | --- |
 | 03 | Обложка альбома «СКФУ — Звук победы» | [lab03](it-and-programming/lab03/) |
+
+#### Самостоятельные работы
+
+| Работа | Содержание | Код |
+| --- | --- | --- |
+| 01 | Основы JavaScript, обработка событий и управление прозрачностью элементов | [self01](it-and-programming/self01/) |
 
 ## Структура
 
@@ -34,7 +43,7 @@
 - `it-and-programming/labNN/` — работы по информационным технологиям и программированию.
 - `.github/workflows/pages.yml` — проверка сборки в PR и публикация через GitHub Pages.
 - `scripts/build-pages.sh` — подготовка последней версии личного сайта к публикации.
-
+- `it-and-programming/selfNN/` — самостоятельные работы по информационным технологиям и программированию.
 
 
 ## Локальный просмотр
