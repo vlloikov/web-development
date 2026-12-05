@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>JavaScript. Основы — Самостоятельная работа № 1</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <main class="page">
+            <header class="page-header">
+                <p class="eyebrow">Информационные технологии и программирование</p>
+                <p class="work-number">Самостоятельная работа № 1 · Вариант 12</p>
+                <h1>Управление прозрачностью</h1>
+                <p class="description">
+                    Изменение свойства opacity элемента с помощью JavaScript и обработчиков событий.
+                </p>
+            </header>
+
+            <section class="demo" aria-labelledby="demo-title">
+                <div class="demo-header">
+                    <div>
+                        <h2 id="demo-title">Цветной блок</h2>
+                        <p class="helper">Клетчатый фон помогает увидеть изменение прозрачности.</p>
+                    </div>
+                    <div class="readout">
+                        <span class="readout-label">opacity</span>
+                        <output id="opacity-value" aria-live="polite">1</output>
+                    </div>
+                </div>
+
+                <div class="preview">
+                    <div id="color-block" class="color-block">
+                        <span>JavaScript</span>
+                        <strong>Цветной блок</strong>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="make-transparent" class="button button-primary" type="button">
+                        Сделать прозрачным
+                    </button>
+                    <button id="restore-opacity" class="button button-secondary" type="button">
+                        Вернуть непрозрачность
+                    </button>
+                </div>
+            </section>
+
+            <footer class="page-footer">СКФУ · ПИЖ-б-о-26-1(2) · Лоиков Владислав</footer>
+        </main>
+    </body>
+</html>
